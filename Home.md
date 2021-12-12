@@ -1,1 +1,1 @@
-Welcome to the YaHei-Build wiki!
+[安装方法](安装方法)
